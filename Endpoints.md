@@ -1,8 +1,14 @@
+## Authentication
+
+* GET /api/auth/login
+* GET /api/auth/logout
+* POST /api/auth/signup (signup)
+* GET /api/auth/unauthorized
+
 ## Users
 
 * GET /api/users/id
 * PATCH /api/users/id (edit profile)
-* POST /api/users (signup)
 * GET /api/users (get all users)
 
 ## Songs
