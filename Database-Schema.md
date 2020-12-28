@@ -5,8 +5,9 @@
 | id              	| int    	| Primary Key      	|
 | username        	| string 	| Not null, unique 	|
 | email           	| string 	| Not null, unique 	|
-| hashed_password 	| string 	| Not null         	|
 | about           	| text   	| nullable         	|
+| image_url          	| string	| nullable         	|
+| hashed_password 	| string 	| Not null         	|
 
 
 ## Songs
