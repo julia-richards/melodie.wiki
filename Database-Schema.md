@@ -19,3 +19,13 @@
 | description  	| text   	| nullable                	|
 | imageUrl     	| string 	| nullable                	|
 | userId       	| int    	| Foreign Key -> users.id 	|
+
+
+
+## Likes 
+
+| column name  	| key  	| details                 	|
+|--------------	|------	|-------------------------	|
+| id           	| int  	| Primary Key             	|
+| userId       	| int  	| Foreign Key -> users.id 	|
+| songId       	| int  	| Foreign Key -> songs.id 	|
