@@ -18,6 +18,7 @@
 | length       	| float  	| Not null                	|
 | description  	| text   	| nullable                	|
 | imageUrl     	| string 	| nullable                	|
+| songUrl     	| string 	| nullable                	|
 | userId       	| int    	| Foreign Key -> users.id 	|
 
 
