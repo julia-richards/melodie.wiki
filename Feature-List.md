@@ -1,37 +1,36 @@
 
 ## User Authentication
-
-- Users can sign up, login, and sign out.
-
-- Enable demo user that can use application.
-
-- Not authorized users can only see landing page.
+- Users can sign up, log in, and sign out.
+- Log in as Demo User.
+- Unauthorized users can only view landing page.
 
 
-Songs
-Upload form
-Edit form
-Delete
+## Songs
+- Song Player
+    - Song plays with progress bar
+    - Play/Pause button
+- Users can upload a song
+- Users can edit/delete songs they uploaded
 
 
-Song playing with progress bar, continuous play
-Play, pause, 
+## Search
+- Search for songs by title
 
 
-User page
-Sign up form
-Edit profile form
+## Likes
+- Like/Unlike other users' songs
+- Like button displayed on song previews and song page
 
 
-
-Search bar - title
-
-
-Likes on songs
+## User Profile
+- Displays all of user's uploads, and liked songs
+- Users can edit their profile.
 
 
-Songs page
+## Song page
+- Displays a song's details
+- Users can edit details on songs they uploaded.
 
 
-**BONUS
-Playlists
+## In Progress
+- Playlists
