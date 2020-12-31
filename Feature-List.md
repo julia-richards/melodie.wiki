@@ -1,15 +1,15 @@
 
 ## User Authentication
-- Users can sign up, log in, and sign out.
-- Log in as Demo User.
-- Unauthorized users can only view landing page.
+*   Users can sign up, log in, and sign out.
+*   Log in as Demo User.
+*   Unauthorized users can only view landing page.
 
 
 ## Songs
 - Song Player
     - Song plays with progress bar
     - Play/Pause button
-- Users can upload a song
+- Users can upload songs
 - Users can edit/delete songs they uploaded
 
 
@@ -32,5 +32,5 @@
 - Users can edit details on songs they uploaded.
 
 
-## In Progress
-- Playlists
+**_In Progress_**
+- _Playlists_
