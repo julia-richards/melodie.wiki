@@ -21,14 +21,13 @@
 - Like/Unlike other users' songs
 - Like button displayed on song previews and song page
 
-
-## User Profile
-- Displays all of user's uploads.
-
-
 ## Song page
 - Displays a song's details
 - Users can edit details on songs they uploaded.
+
+
+## User Profile
+- Displays all of user's uploads.
 
 
 **_In Progress_**
