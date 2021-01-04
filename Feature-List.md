@@ -23,8 +23,7 @@
 
 
 ## User Profile
-- Displays all of user's uploads, and liked songs
-- Users can edit their profile.
+- Displays all of user's uploads.
 
 
 ## Song page
